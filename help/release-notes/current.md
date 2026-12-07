@@ -38,12 +38,13 @@ See also the [current release notes for Adobe Experience Manager as a Cloud Serv
 The release date for [!UICONTROL Cloud Manager] 2026.12.0 is Thursday, December 3, 2026. 
 <!-- There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
-The next planned release is Thursday, January , 2026.
+The next planned release is Thursday, January 21, 2027.
 
 <!-- SAVE FOR FUTURE POSSIBLE USE There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
 ## New features {#new-features}
 
+There are no new features in this month's Cloud Manager release.
 
 
 ## Beta programs {#beta-program}
@@ -62,8 +63,14 @@ The following beta program opportunity is currently available:
 
 ## Bug fixes {#bug-fixes}
 
+* Stopping a scheduled production deployment returned an error. Cancelling a production deployment at the Schedule step failed with an HTTP 500 error because the cancel command was misinterpreted internally. Stopping a scheduled production deployment now works correctly. (CMGR-82228)
+* Pipeline execution details did not open beyond the first page of results. Opening the execution details for a pipeline that was not on the current page redirected incorrectly and failed to load. The selected pipeline is now loaded and execution details open reliably regardless of how many pipelines a program has. (CMGR-82574)
+* Git pushes larger than 1 MB failed through the Git proxy. A Git push whose pack exceeded roughly 1 MB failed because an HTTP header was forwarded incorrectly upstream. Large pushes now complete successfully through the Cloud Manager Git proxy. (CMGR-82704)
+* Access token name errors were not shown when creating or renaming tokens. When creating or renaming a repository access token, errors such as a name already in use or a reserved name were not surfaced in the UI, leaving users without feedback. These validation messages are now displayed correctly. (CMGR-81582)
 
 
-<!--
-Known Issues {#known-issues}
--->
+<!-- There are no significant bug fixes in the December 2027 Cloud Manager release. -->
+
+<!-- ## Known issues {#known-issues} -->
+
+
