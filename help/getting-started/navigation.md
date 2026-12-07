@@ -53,14 +53,13 @@ The first is the Cloud Manager header. The header is always visible while you us
 
 | Area | Description |
 | --- | --- |
-| ![Show menu icon, hamburger](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ShowMenu_18_N.svg) | A drop-down menu that provides access to tabs for specific parts of an individual program.<br>To determine the type of service your program has (AMS or AEMaaCS), see the [Program Cards section](#program-cards) of this document.|
+| Show menu icon, hamburger | A drop-down menu that provides access to tabs for specific parts of an individual program.<br>To determine the type of service your program has (AMS or AEMaaCS), see the [Program Cards section](#program-cards) of this document.|
 | ![Adobe red and white icon](/help/getting-started/assets/AdobeLogoWhiteOnRed.svg) Cloud Manager | Click to open the **My Programs** console of Cloud Manager, no matter where you are in Cloud Manager. |
 | *`Name of selected organization`* | The organization selector displays the organization that you are currently signed into (in this example, *Foundation Internal*). Click to switch to another organization if your Adobe ID is associated with multiple organizations. |
 | ![Feedback icon](/help/getting-started/assets/AppComment.svg) Feedback | Click to provide feedback to Adobe about Cloud Manager. |
-| ![AI Assistant icon](/help/getting-started/assets/AIChat.svg) | The AI Assistant offers a conversational interface designed to streamline finding answers to your AEM-related queries. See [AI Assistant](https://experienceleague.adobe.com/en/docs/experience-manager-65/content/ai-in-aem/ai-assistant/ai-assistant-in-aem#) |
-| ![Help icon](https://spectrum.adobe.com/static/icons/workflow_18/Smock_HelpOutline_18_N.svg)  | Click to provide quick access to learning and support resources. |
+| Help icon | Click to provide quick access to learning and support resources. |
 | ![White bell icon](/help/getting-started/assets/Bell.svg) | Click to view the number of currently assigned incomplete [notifications](/help/using/notifications.md) |
-| ![Apps icon](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Apps_18_N.svg)  | Click to move quickly between the AEM Home page and AEM solutions |
+| Apps icon | Click to move quickly between the AEM Home page and AEM solutions |
 | *`Dynamic Account icon`* | Click your user picture to access your **Account Settings** and **Program Settings**, or to sign out.<br>If you chose not to add a user picture, an icon is randomly assigned (as seen in the toolbar image above). |
 
 <!--
@@ -112,8 +111,8 @@ You can use the following sort options to find the program you want quickly:
   * Date Created
   * Program Name
   * Status
-* ![Sort order down icon](https://spectrum.adobe.com/static/icons/workflow_18/Smock_SortOrderDown_18_N.svg) / ![Sort order up icon](https://spectrum.adobe.com/static/icons/workflow_18/Smock_SortOrderUp_18_N.svg) Sort programs up or down, respectively.
-* ![Classic grid view icon](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ClassicGridView_18_N.svg) / ![Text bulleted icon or list](https://spectrum.adobe.com/static/icons/workflow_18/Smock_TextBulleted_18_N.svg) View programs in grid form or list form, respectively.
+* Sort order down / Sort order up icon - Sort programs up or down, respectively.
+* Classic grid view icon / Text bulleted icon or list - View programs in grid form or list form, respectively.
 
 #### Program cards {#program-cards}
 
@@ -130,11 +129,11 @@ A card or row in a table represents each program, providing an overview of the p
 * Configured solutions
 * Creation date
 
-Click ![Info icon](/help/getting-started/assets/Info.svg) to get quick access to additional information about the program (useful in list view).
+Click Info icon to get quick access to additional information about the program (useful in list view).
 
 ![Information pop-up in Cloud Manager AMS](/help/getting-started/assets/cloud-manager-information-view.png)
 
-Clicking ![More icon, ellipsis](https://spectrum.adobe.com/static/icons/workflow_18/Smock_More_18_N.svg) provides access to additional actions you can take on the program.
+Clicking More icon, ellipsis provides access to additional actions you can take on the program.
 
 ![Ellipsis button for programs](/help/getting-started/assets/cloud-manager-program-ellipsis.png)
 

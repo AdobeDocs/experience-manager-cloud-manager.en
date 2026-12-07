@@ -1,6 +1,6 @@
 ---
-title: Release Notes for Cloud Manager 2026.11.0
-description: Learn about the release of Cloud Manager 2026.11.0 in Adobe Managed Services.
+title: Release Notes for Cloud Manager 2026.12.0
+description: Learn about the release of Cloud Manager 2026.12.0 in Adobe Managed Services.
 feature: Release Information
 exl-id: cc1dc94b-129d-4de7-8e57-8fc5dcba7d9f
 TQID: 'https://experienceleague.adobe.com/4zfTpSYuFwrJZ-oeL1SObT14v2Rd--Z1hKn5JllHAro'
@@ -23,34 +23,29 @@ topic_v2:
     internal-label: Optimization
 ---
 
-# Release notes for Cloud Manager 2026.11.0 in Adobe Managed Services {#release-notes}
+# Release notes for Cloud Manager 2026.12.0 in Adobe Managed Services {#release-notes}
 
 <!-- add "hold: true" to metadata above to be able to commit/merge to Main WITHOUT Publishig -->
 
 <!-- RELEASE WIKI  https://wiki.corp.adobe.com/display/DMSArchitecture/Cloud+Manager+2025.04.0+Release -->
 
-Learn about the release of [!UICONTROL Cloud Manager] 2026.11.0 in Adobe Managed Services.
+Learn about the release of [!UICONTROL Cloud Manager] 2026.12.0 in Adobe Managed Services.
 
 See also the [current release notes for Adobe Experience Manager as a Cloud Service](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/release-notes/home).
 
 ## Release dates {#release-date}
 
-The release date for [!UICONTROL Cloud Manager] 2026.11.0 is Thursday, November 5, 2026. 
+The release date for [!UICONTROL Cloud Manager] 2026.12.0 is Thursday, December 3, 2026. 
 <!-- There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
-The next planned release is Thursday, December 3, 2026.
+The next planned release is Thursday, January 21, 2027.
 
 <!-- SAVE FOR FUTURE POSSIBLE USE There are no significant new features or bug fixes in the May Cloud Manager release. -->
 
 ## New features {#new-features}
 
-### Web Tier Pipelines for AEM Managed Services {#web-tier-pipelines}
+There are no new features in this month's Cloud Manager release.
 
-Cloud Manager now supports dedicated Web Tier Pipelines for AMS programs, allowing teams to deploy Dispatcher and web tier configurations independently from full stack deployments. This enables faster iteration on web tier changes while reducing unnecessary full pipeline executions. 
-
-When a Web Tier Pipeline is configured, full stack pipelines automatically skip web tier deployment for that environment to prevent deployment conflicts. Removing the Web Tier Pipeline restores the default deployment behavior automatically. <!-- CMGR-27553 -->
-
-See [Web tier config pipelines](/help/overview/ci-cd-pipelines.md#web-tier-config-pipelines).
 
 ## Beta programs {#beta-program}
 
@@ -68,14 +63,14 @@ The following beta program opportunity is currently available:
 
 ## Bug fixes {#bug-fixes}
 
-
-* Code quality scan fails on large projects. The code quality (SonarQube) scan generates multi-gigabyte debug logs and is killed when scanning certain bundled libraries, failing the build. The scan has been corrected so it completes normally on affected projects. (CMGR-80025)
-
-* Sites usage CSV export showed month labels shifted by one month. On the License > Sites Usage Details page, the CSV export shows month labels shifted one month earlier for users in time zones behind UTC. The export now shows the correct month labels regardless of the user's time zone. (CMGR-80903)
-
-* Reusing an access token name no longer overwrites the existing token. Reusing an existing access token name within a program overwrites the shared token and creates duplicate access secrets. Cloud Manager now handles token name reuse correctly, preventing accidental overwrites and duplicates. (CMGR-81236)
+* Stopping a scheduled production deployment returned an error. Cancelling a production deployment at the Schedule step failed with an HTTP 500 error because the cancel command was misinterpreted internally. Stopping a scheduled production deployment now works correctly. (CMGR-82228)
+* Pipeline execution details did not open beyond the first page of results. Opening the execution details for a pipeline that was not on the current page redirected incorrectly and failed to load. The selected pipeline is now loaded and execution details open reliably regardless of how many pipelines a program has. (CMGR-82574)
+* Git pushes larger than 1 MB failed through the Git proxy. A Git push whose pack exceeded roughly 1 MB failed because an HTTP header was forwarded incorrectly upstream. Large pushes now complete successfully through the Cloud Manager Git proxy. (CMGR-82704)
+* Access token name errors were not shown when creating or renaming tokens. When creating or renaming a repository access token, errors such as a name already in use or a reserved name were not surfaced in the UI, leaving users without feedback. These validation messages are now displayed correctly. (CMGR-81582)
 
 
-<!--
-Known Issues {#known-issues}
--->
+<!-- There are no significant bug fixes in the December 2027 Cloud Manager release. -->
+
+<!-- ## Known issues {#known-issues} -->
+
+
